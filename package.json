@@ -38,7 +38,7 @@
   "devDependencies": {
     "@pragmatic-divops/commitlint-config": "1.0.69",
     "ban-sensitive-files": "1.10.11",
-    "cz-conventional-changelog": "6.1.0",
+    "cz-conventional-changelog": "6.1.1",
     "husky": "9.1.7",
     "lockfile-lint": "5.1.1",
     "ls-engines": "0.9.4",
